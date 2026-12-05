@@ -1,12 +1,13 @@
 name: Build Windows Release
 
 # Release builds need the reviewed offline wheelhouse/ (gitignored, see
-# SECURITY.md) and signing secrets, so they run only for version tags or by hand,
-# not on every push/PR to main.
+# SECURITY.md) and signing secrets, so they run only by manual dispatch when
+# reviewed offline wheels are provided — never automatically on source tags.
 on:
-  push:
-    tags: [ 'v*' ]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build-windows:
