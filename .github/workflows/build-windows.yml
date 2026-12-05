@@ -91,7 +91,7 @@ jobs:
         & signtool sign /fd SHA256 /td SHA256 /tr http://timestamp.digicert.com /f $certPath /p $env:WINDOWS_SIGNING_CERT_PASSWORD dist/id_app.exe
         & signtool verify /pa /v dist/id_app.exe
     - name: Upload artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: id_app-windows
         path: |
