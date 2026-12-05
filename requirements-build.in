@@ -9,5 +9,5 @@ PySide6_Essentials==6.11.1
 pyinstaller==6.17.0
 pyinstaller-hooks-contrib==2026.6
 pytest==9.1.1
-setuptools==83.0.0
+setuptools==84.2.1
 shiboken6==6.11.1
