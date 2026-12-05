@@ -32,7 +32,7 @@ jobs:
         $head = git -C $src rev-parse HEAD
         if ($LASTEXITCODE -ne 0 -or $head -ne $env:GITHUB_SHA) { throw 'Checked-out commit differs from GITHUB_SHA' }
     - name: Set up Python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v7
       with:
         python-version: '3.14'
     - name: Require reviewed offline dependencies
